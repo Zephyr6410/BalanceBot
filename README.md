@@ -10,14 +10,16 @@
 
 ## About
 
-[DcaPal](https://dcapal.com) is a pragmatic **Dollar Cost Averaging tool** for passive investors like me:
-financially-educated people managing their own portfolios of not-too-many assets replicating major world indices.
+[DcaPal](https://dcapal.com) is a **pragmatic Dollar Cost Averaging tool** for passive investors: financially-educated people managing small-to-medium portfolios replicating major world indices.
 
-I was facing a common problem: it's that time of the month, got some savings to invest and have to split them across my
-portfolio assets. *How the heck can I do it so that my portfolio stays balanced?*
+Every month/quarter, many investors face the same question:
+*“How do I split my savings across assets so my portfolio stays balanced?”*
 
-Hence DcaPal. You come here every week/month/quarter, build your portfolio, define asset allocation in percentage, input
-how much you want to invest and **let the algorithm do the splitting for you**.
+**DcaPal solves this problem.** Simply:
+
+1. Build your portfolio and define your asset allocation in percentages.
+2. Enter the amount you want to invest.
+3. **Let the algorithm split it automatically** — keeping your portfolio balanced and saving you time.
 
 ## Demo
 
