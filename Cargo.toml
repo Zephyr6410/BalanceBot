@@ -32,7 +32,7 @@ axum = { version = "0.8.4", features = ["macros"] }
 axum-extra = { version = "0.10.1", features = ["typed-header"] }
 config = "0.15.11"
 console_error_panic_hook = { version = "0.1.7" }
-const_format = "0.2.34"
+const_format = "0.2.35"
 chrono = { version = "0.4.41", features = ["serde"] }
 deadpool-redis = { version = "0.20.0", features = ["serde"] }
 env_logger = "0.11.8"
